@@ -1,2 +1,2 @@
-# usernamesilentware.github.io
-Mi primera pagina web
+exclude:
+  - README.md
