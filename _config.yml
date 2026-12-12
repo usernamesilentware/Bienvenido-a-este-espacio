@@ -4,3 +4,4 @@ lang: es
 theme: minima
 url: "https://usernamesilentware.github.io"
 baseurl: "/Bienvenido-a-este-espacio"
+show_excerpts: true
