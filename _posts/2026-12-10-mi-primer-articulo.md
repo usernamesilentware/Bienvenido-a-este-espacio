@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Mi primer artículo"
-data: 12 de Diciembre de 2026 - Perú, La Libertad, Trujillo, La Esperanza
+date: 2026-12-12
 ---
 
 Este es mi primer artículo en **Tecniker - PCs y Tecnologías de la Información**.
