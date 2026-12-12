@@ -17,7 +17,7 @@ Cada fabricante diseña su hardware a su manera. Si cada programa tuviera que co
 
 Por eso los drivers dependen del hardware que controlan **y** del sistema operativo: un driver de Windows no sirve en Linux.
 
-## El recorrido de una orden, paso a paso
+## El recorrido de una orden
 
 Supongamos que una aplicación quiere leer datos de un dispositivo:
 
