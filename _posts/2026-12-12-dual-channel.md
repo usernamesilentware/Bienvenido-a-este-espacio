@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "Dual Channel: por qué dos módulos de RAM rinden más que uno"
+title: "Dual Channel: ¿Por qué dos módulos de RAM rinden más que uno?"
 date: 2026-12-12
-excerpt: "Dos carriles son mejores que uno: descubre cómo el canal dual duplica el ancho de banda de tu memoria RAM y por qué importa en qué ranuras la instalas."
+excerpt: "Dos carriles son mejores que uno: Descubre cómo el canal dual duplica el ancho de banda de tu memoria RAM y por qué importa en qué ranuras la instalas."
 ---
 
 Imagina una autopista con un solo carril: por muy rápidos que sean los autos, solo pasan en fila. Si le agregas un segundo carril, circulan el doble de autos al mismo tiempo. El **Dual Channel** (canal dual) hace exactamente eso con la memoria RAM de tu computadora.
@@ -28,7 +28,7 @@ El cálculo es sencillo:
 
 *Ejemplo: DDR4-3200 realiza 3200 millones de transferencias por segundo × 8 bytes = 25 600 MB/s, o sea, 25,6 GB/s por canal.*
 
-## Ganged y unganged: dos formas de trabajar
+## Ganged y unganged, son dos formas de trabajar
 
 En las primeras implementaciones, los dos canales se fusionaban en un único bus ancho de 128 bits (modo *ganged*). Hoy, los sistemas modernos suelen usar el modo *unganged*: mantienen **dos canales independientes de 64 bits** que el controlador puede atender por separado, lo que da más flexibilidad.
 
@@ -36,7 +36,7 @@ En las primeras implementaciones, los dos canales se fusionaban en un único bus
 
 La memoria DDR5 agrega un detalle: **cada módulo ya trae dos subcanales independientes de 32 bits**, mientras que en DDR4 cada módulo tiene un solo canal de 64 bits. Por eso, con dos módulos DDR5 en dual channel, el sistema trabaja con **cuatro subcanales** en total.
 
-## La realidad: teoría frente a práctica
+## La realidad de la teoría frente a práctica
 
 Esos números son el máximo teórico. En el uso real, la mejora **depende de lo que hagas**. En algunas pruebas con juegos la diferencia fue de apenas alrededor de un 5 %, y en otras fue mucho mayor. Suele notarse más en tareas que mueven mucha memoria, como edición de video, juegos exigentes o equipos con gráficos integrados que usan la RAM del sistema.
 
