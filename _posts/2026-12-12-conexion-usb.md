@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "Conexión por USB: cómo tu teléfono se convierte en una tarjeta de red"
+title: "Conexión por USB: ¿Cómo tu teléfono se convierte en una tarjeta de red?"
 date: 2026-12-12
-excerpt: "Descubre qué ocurre dentro del cable: cómo tu teléfono se presenta ante la PC como un adaptador de red y le da acceso a internet."
+excerpt: "Descubre qué ocurre dentro del cable: Cómo tu teléfono se presenta ante la PC como un adaptador de red y le da acceso a internet."
 ---
 
 ¿Alguna vez activaste la opción **conexión a red por USB** y tu PC se conectó a internet sin Wi-Fi? Detrás de ese botón ocurre una pequeña cadena de eventos en la que el teléfono deja de ser solo un dispositivo de carga y pasa a comportarse como una **tarjeta de red externa**.
