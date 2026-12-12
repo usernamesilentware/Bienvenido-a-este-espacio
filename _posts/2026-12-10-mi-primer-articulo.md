@@ -73,5 +73,3 @@ Con un solo cable, el teléfono se convierte en una tarjeta de red, un servidor 
 
 - [ArchWiki: Android tethering](https://wiki.archlinux.org/title/Android_tethering)
 - [Gentoo Wiki: Android USB tethering](https://wiki.gentoo.org/wiki/Android_USB_tethering)
-
-  ![Cable USB conectando el teléfono a la PC]({{ "/assets/images/telefono.jpg" | relative_url }})
