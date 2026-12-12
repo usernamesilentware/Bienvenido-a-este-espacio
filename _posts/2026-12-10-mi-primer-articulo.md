@@ -1,10 +1,10 @@
 ---
 layout: post
 title: "Mi primer artículo"
-date: 212 de Diciembre de 2026 - Perú, La Libertad, Trujillo, La Esperanza
+data: 12 de Diciembre de 2026 - Perú, La Libertad, Trujillo, La Esperanza
 ---
 
-Este es mi primer artículo en **Tecnología del Mundo**.
+Este es mi primer artículo en **Tecniker - PCs y Tecnologías de la Información**.
 
 ## ¿De qué trata este espacio?
 
