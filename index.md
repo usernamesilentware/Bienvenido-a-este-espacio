@@ -2,4 +2,4 @@
 layout: home
 ---
 
-Bienvenido a Tecnología del Mundo. Espacio dedicado para los amantes de la tecnología.
+Bienvenido a Tecniker - PCs y Tecnologías de la Información. Espacio dedicado para los amantes de la tecnología.
