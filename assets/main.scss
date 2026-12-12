@@ -101,3 +101,8 @@
 .post-list > li:hover .post-link {
   color: #2563eb;
 }
+// Ocultar el botón de menú (3 barritas) del celular
+.site-nav .menu-icon,
+.site-nav label[for="nav-trigger"] {
+  display: none !important;
+}
